@@ -972,7 +972,7 @@ const matchProfiles = {
     'arsenal-a-2627': {
         competition: 'Premier League',
         title: 'Arsenal vs Manchester City',
-        meta: 'Emirates Stadium · Sat 28 Nov 2026 · 15:00 GMT',
+        meta: 'Emirates Stadium · Sun 29 Nov 2026 · 16:30 GMT',
         lineup: [],
         notes: "Premier League Matchday 12. City travel to the Emirates for a top-of-the-table clash against Arsenal — the Community Shield winners who beat City 3-0 in August. Sources: mancity.com; skysports.com (PL 2026/27 fixtures)."
     }
