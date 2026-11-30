@@ -180,9 +180,9 @@ const playerProfiles = {
         stats: { 'Appearances': 9, 'PL Goals': 1, 'All Comps Goals': 2, 'Assists': 0 }
     },
     'Erling Haaland': {
-        description: "Norwegian goal machine and Premier League record-breaker. The fastest player ever to reach 100 PL goals (in just 111 matches). First player in history to score against all 25 Premier League teams he has faced. Scored his 13th-ever goal against Leipzig with a 78th-minute winner at the Red Bull Arena on 4 November — his 14th of the 2026/27 season in all competitions.",
+        description: "Norwegian goal machine and Premier League record-breaker. The fastest player ever to reach 100 PL goals (in just 111 matches). First player in history to score against all 25 Premier League teams he has faced. Scored his 13th-ever goal against Leipzig with a 78th-minute winner on 4 November — his 14th of the season. Netted at the Emirates on 29 November to reach 10 PL goals and 15 in all competitions.",
         photo: 'https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Erling_Haaland_June_2025.jpg/330px-Erling_Haaland_June_2025.jpg',
-        stats: { 'PL Goals': 9, 'All Comps Goals': 14, 'Appearances': 12, 'Assists': 0 }
+        stats: { 'PL Goals': 10, 'All Comps Goals': 15, 'Appearances': 13, 'Assists': 0 }
     },
     'Omar Marmoush': {
         description: "DEPARTED (28 Aug 2026): Joined Tottenham Hotspur on a season-long loan with a £60m obligation to buy (£50m guaranteed + £10m add-ons). The Egyptian forward made 61 appearances for City after signing from Eintracht Frankfurt in January 2025, contributing 16 goals and 6 assists across all competitions. He wears No. 22 at Spurs, where he joins former City teammate Savinho. Sources: Sky Sports; Yahoo Sports; Egypt Independent; mancity.com.",
@@ -244,8 +244,8 @@ const playerProfiles = {
         stats: { 'Appearances': 0, 'PL Goals': 0, 'All Comps Goals': 0, 'Assists': 0 }
     },
     'Enzo Fernández': {
-        description: "Argentine World Cup winner signed from Chelsea in a joint British-record £125m deal on 1 September 2026, equalling Liverpool's fee for Alexander Isak. Wears No. 17 — the shirt made famous by Kevin De Bruyne during his decade at the Etihad. A dynamic central midfielder who excels at progressing the ball, pressing, and arriving late into the box. Scored his first City PL goal against Sunderland on 20 September 2026 and his first UCL goal at RB Leipzig on 4 November — restoring City's lead in the 58th minute before Haaland sealed the win. Five-year contract to June 2031. Sources: mancity.com; ESPN; Sky Sports; Bundesliga.com.",
-        stats: { 'Appearances': 5, 'PL Goals': 1, 'All Comps Goals': 2, 'Assists': 0 }
+        description: "Argentine World Cup winner signed from Chelsea in a joint British-record £125m deal on 1 September 2026, equalling Liverpool's fee for Alexander Isak. Wears No. 17 — the shirt made famous by Kevin De Bruyne during his decade at the Etihad. A dynamic central midfielder who excels at progressing the ball, pressing, and arriving late into the box. Scored his first City PL goal against Sunderland (20 Sep), his first UCL goal at RB Leipzig (4 Nov, restoring City's lead), and his second PL goal at Arsenal on 29 November — a clinical finish from Bouaddi's forward pass. Five-year contract to June 2031. Sources: mancity.com; ESPN; Sky Sports.",
+        stats: { 'Appearances': 6, 'PL Goals': 2, 'All Comps Goals': 3, 'Assists': 0 }
     },
     'Iliman Ndiaye': {
         description: "Senegal international winger signed from Everton for £65m on 1 September 2026. Wears No. 7. The 26-year-old is equally effective on either flank and was one of the Premier League's standout performers across two seasons at Goodison Park. City moved quickly after Tottenham's pursuit collapsed. \"My heart was set on joining City,\" Ndiaye told mancity.com. Five-year contract. Sources: mancity.com ('Ndiaye signs for City'; 'Ndiaye: My heart was set on joining City' — 1 Sep 2026); ESPN; Sky Sports; Washington Times.",
@@ -971,10 +971,27 @@ const matchProfiles = {
     },
     'arsenal-a-2627': {
         competition: 'Premier League',
-        title: 'Arsenal vs Manchester City',
-        meta: 'Emirates Stadium · Sun 29 Nov 2026 · 16:30 GMT',
-        lineup: [],
-        notes: "Premier League Matchday 12. City travel to the Emirates for a top-of-the-table clash against Arsenal — the Community Shield winners who beat City 3-0 in August. Sources: mancity.com; skysports.com (PL 2026/27 fixtures)."
+        title: 'Arsenal 2-2 Manchester City',
+        meta: 'Emirates Stadium · Sun 29 Nov 2026 · FT',
+        lineupConfirmed: true,
+        result: {
+            home: 2, away: 2,
+            scorers: "Haaland 34' (MCI — Gvardiol); Havertz 40' (ARS); Fernández 48' (MCI — Bouaddi); Timber 83' (ARS — corner)"
+        },
+        lineup: [
+            { pos: 'GK',  name: 'Donnarumma' },
+            { pos: 'DEF', name: 'Nunes' },
+            { pos: 'DEF', name: 'Khusanov' },
+            { pos: 'DEF', name: 'Guehi' },
+            { pos: 'DEF', name: 'Gvardiol' },
+            { pos: 'MID', name: 'Bouaddi' },
+            { pos: 'MID', name: 'Anderson' },
+            { pos: 'FWD', name: 'Ndiaye' },
+            { pos: 'FWD', name: 'Fernández' },
+            { pos: 'FWD', name: 'Doku' },
+            { pos: 'FWD', name: 'Haaland' }
+        ],
+        notes: "Premier League Matchday 12. City led twice — Haaland (34') from Gvardiol's cutback and Fernández (48') from Bouaddi's incisive pass — but Arsenal levelled both times. Kai Havertz headed in Mikel Merino's delivery at 40'. Jurriën Timber converted from an 83rd-minute corner to make it 2-2. City were denied a stoppage-time penalty appeal; Maresca said post-match 'we were denied a clear penalty.' Timber escaped a red card despite being accused of pulling Doku's hair. An Arsenal goal from Havertz was ruled out for offside in the first half. Arsenal top (29 pts); City 2nd (23 pts), 6 points behind. City winless in five Premier League games. Sources: ESPN ('Arsenal 2-2 Man City: Champions snatch point despite late VAR controversy' — 29 Nov 2026); Arseblog; 101greatgoals.com; FotMob (confirmed lineups — 29 Nov 2026)."
     }
 };
 
