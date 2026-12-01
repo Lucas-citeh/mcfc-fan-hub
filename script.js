@@ -969,6 +969,24 @@ const matchProfiles = {
         lineup: [],
         notes: "UCL League Phase Matchday 5. Napoli led twice at the Etihad before City hit back twice to earn a share of the spoils. Ayyoub Bouaddi notched his first City goal in the 67th minute to equalise, before Napoli restored their lead shortly after. Rayan Cherki rescued a point with a late 86th-minute strike — his 8th goal of the 2026/27 season in all competitions. City's UCL record: P5 W3 D1 L1 (10 points, 6th in league phase). Sources: Sky Sports ('Man City 2-2 Napoli: Rayan Cherki equalises late but Enzo Maresca's team frustrate in Champions League draw' — 24 Nov 2026); mancity.com ('City hit back twice to share the spoils with Napoli' — 24 Nov 2026); ESPN ('Man City 2-2 Napoli (Nov 24, 2026) Game Analysis'); tempo.co ('Napoli Deny Manchester City Victory in 2-2 Champions League Stalemate'); nationpress.com ('Man City vs Napoli: Cherki seals 2-2 draw in 86th minute'); VAVEL USA (Nov 24, 2026)."
     },
+    'leeds-h-2627': {
+        competition: 'Premier League',
+        title: 'Manchester City vs Leeds United',
+        meta: 'Etihad Stadium · Wed 2 Dec 2026 · 20:00 GMT',
+        lineup: []
+    },
+    'brentford-a-2627': {
+        competition: 'Premier League',
+        title: 'Brentford vs Manchester City',
+        meta: 'Gtech Community Stadium · Sat 5 Dec 2026 · 15:00 GMT',
+        lineup: []
+    },
+    'bradford-h-efl-2627': {
+        competition: 'Carabao Cup — Quarter-Final',
+        title: 'Manchester City vs Bradford City',
+        meta: 'Etihad Stadium · Tue 15 Dec 2026 · 20:00 GMT',
+        lineup: []
+    },
     'arsenal-a-2627': {
         competition: 'Premier League',
         title: 'Arsenal 2-2 Manchester City',
