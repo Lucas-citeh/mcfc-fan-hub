@@ -180,9 +180,9 @@ const playerProfiles = {
         stats: { 'Appearances': 9, 'PL Goals': 1, 'All Comps Goals': 2, 'Assists': 0 }
     },
     'Erling Haaland': {
-        description: "Norwegian goal machine and Premier League record-breaker. The fastest player ever to reach 100 PL goals (in just 111 matches). First player in history to score against all 25 Premier League teams he has faced. Scored his 13th-ever goal against Leipzig with a 78th-minute winner on 4 November — his 14th of the season. Netted at the Emirates on 29 November to reach 10 PL goals and 15 in all competitions.",
+        description: "Norwegian goal machine and Premier League record-breaker. The fastest player ever to reach 100 PL goals (in just 111 matches). First player in history to score against all 25 Premier League teams he has faced. Netted at the Emirates on 29 November to reach 10 PL goals and 15 in all competitions. Scored his 100th home league goal for City against Leeds on 2 December — his first ever goal against them — moving above Eric Brook as City's second-highest home league scorer of all time.",
         photo: 'https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Erling_Haaland_June_2025.jpg/330px-Erling_Haaland_June_2025.jpg',
-        stats: { 'PL Goals': 10, 'All Comps Goals': 15, 'Appearances': 13, 'Assists': 0 }
+        stats: { 'PL Goals': 11, 'All Comps Goals': 16, 'Appearances': 14, 'Assists': 0 }
     },
     'Omar Marmoush': {
         description: "DEPARTED (28 Aug 2026): Joined Tottenham Hotspur on a season-long loan with a £60m obligation to buy (£50m guaranteed + £10m add-ons). The Egyptian forward made 61 appearances for City after signing from Eintracht Frankfurt in January 2025, contributing 16 goals and 6 assists across all competitions. He wears No. 22 at Spurs, where he joins former City teammate Savinho. Sources: Sky Sports; Yahoo Sports; Egypt Independent; mancity.com.",
@@ -244,8 +244,8 @@ const playerProfiles = {
         stats: { 'Appearances': 0, 'PL Goals': 0, 'All Comps Goals': 0, 'Assists': 0 }
     },
     'Enzo Fernández': {
-        description: "Argentine World Cup winner signed from Chelsea in a joint British-record £125m deal on 1 September 2026, equalling Liverpool's fee for Alexander Isak. Wears No. 17 — the shirt made famous by Kevin De Bruyne during his decade at the Etihad. A dynamic central midfielder who excels at progressing the ball, pressing, and arriving late into the box. Scored his first City PL goal against Sunderland (20 Sep), his first UCL goal at RB Leipzig (4 Nov, restoring City's lead), and his second PL goal at Arsenal on 29 November — a clinical finish from Bouaddi's forward pass. Five-year contract to June 2031. Sources: mancity.com; ESPN; Sky Sports.",
-        stats: { 'Appearances': 6, 'PL Goals': 2, 'All Comps Goals': 3, 'Assists': 0 }
+        description: "Argentine World Cup winner signed from Chelsea in a joint British-record £125m deal on 1 September 2026, equalling Liverpool's fee for Alexander Isak. Wears No. 17 — the shirt made famous by Kevin De Bruyne during his decade at the Etihad. A dynamic central midfielder who excels at progressing the ball, pressing, and arriving late into the box. Scored his first City PL goal against Sunderland (20 Sep), his first UCL goal at RB Leipzig (4 Nov), his second PL goal at Arsenal (29 Nov), and his third PL goal vs Leeds on 2 December — finishing from Doku's cross to open City's first win in six league games. Five-year contract to June 2031. Sources: mancity.com; ESPN; Sky Sports.",
+        stats: { 'Appearances': 7, 'PL Goals': 3, 'All Comps Goals': 4, 'Assists': 0 }
     },
     'Iliman Ndiaye': {
         description: "Senegal international winger signed from Everton for £65m on 1 September 2026. Wears No. 7. The 26-year-old is equally effective on either flank and was one of the Premier League's standout performers across two seasons at Goodison Park. City moved quickly after Tottenham's pursuit collapsed. \"My heart was set on joining City,\" Ndiaye told mancity.com. Five-year contract. Sources: mancity.com ('Ndiaye signs for City'; 'Ndiaye: My heart was set on joining City' — 1 Sep 2026); ESPN; Sky Sports; Washington Times.",
@@ -971,9 +971,31 @@ const matchProfiles = {
     },
     'leeds-h-2627': {
         competition: 'Premier League',
-        title: 'Manchester City vs Leeds United',
-        meta: 'Etihad Stadium · Wed 2 Dec 2026 · 20:00 GMT',
-        lineup: []
+        title: 'Manchester City 2-0 Leeds United',
+        meta: 'Etihad Stadium · Wed 2 Dec 2026 · FT',
+        lineupConfirmed: true,
+        result: {
+            home: 2, away: 0,
+            scorers: "Fernández 28' (Doku) (MCI); Haaland 40' (Ndiaye) (MCI)"
+        },
+        lineup: [
+            { pos: 'GK',  name: 'Donnarumma' },
+            { pos: 'DEF', name: 'Nunes' },
+            { pos: 'DEF', name: 'Khusanov' },
+            { pos: 'DEF', name: 'Guehi' },
+            { pos: 'DEF', name: 'Gvardiol' },
+            { pos: 'MID', name: 'Bouaddi' },
+            { pos: 'MID', name: 'Anderson' },
+            { pos: 'FWD', name: 'Ndiaye' },
+            { pos: 'FWD', name: 'Fernández' },
+            { pos: 'FWD', name: 'Doku' },
+            { pos: 'FWD', name: 'Haaland' }
+        ],
+        subs: [
+            { minute: 82, name: 'Elias', on: 'Fernández' },
+            { minute: 82, name: "O'Reilly", on: 'Doku' }
+        ],
+        notes: "Premier League Matchday 13. City ended a six-game Premier League winless run with a clinical first-half display. Enzo Fernández opened the scoring in the 28th minute, finishing from Jérémy Doku's low cross for his 3rd PL goal of the season. Erling Haaland doubled the advantage in the 40th minute, converting Iliman Ndiaye's through ball — his 100th home league goal for Manchester City and his first ever against Leeds United, moving him above Eric Brook as City's second-highest all-time home league scorer. Former City goalkeeper James Trafford started in goal for Leeds on his first return to the Etihad since his £40m summer move. City managed the second half with composure; Allan Elias and Nico O'Reilly came on for Fernández and Doku in the 82nd minute. Antoine Semenyo returned to the bench after his nine-game knee injury absence. Sources: TNT Sports ('Manchester City 2-0 Leeds — Haaland's 100th home goal ends win drought at Etihad' — 2 Dec 2026); Yahoo Sports ('Man City end winless Premier League run with victory over Leeds' — 2 Dec 2026); VAVEL USA ('Summary, Manchester City 2-0 Leeds United in Premier League' — 2 Dec 2026); Sky Sports (confirmed lineups — 2 Dec 2026)."
     },
     'brentford-a-2627': {
         competition: 'Premier League',
