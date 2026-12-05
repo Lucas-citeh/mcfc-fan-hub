@@ -999,9 +999,28 @@ const matchProfiles = {
     },
     'brentford-a-2627': {
         competition: 'Premier League',
-        title: 'Brentford vs Manchester City',
-        meta: 'Gtech Community Stadium · Sat 5 Dec 2026 · 15:00 GMT',
-        lineup: []
+        title: 'Brentford 1-1 Manchester City',
+        meta: 'Gtech Community Stadium · Sat 5 Dec 2026 · FT',
+        lineupConfirmed: true,
+        result: {
+            home: 1, away: 1,
+            scorers: "Haaland 45+2' pen (MCI); Thiago 88' (BRE)"
+        },
+        lineup: [
+            { pos: 'GK',  name: 'Donnarumma' },
+            { pos: 'DEF', name: 'Nunes' },
+            { pos: 'DEF', name: 'Dias' },
+            { pos: 'DEF', name: 'Guehi' },
+            { pos: 'DEF', name: "O'Reilly" },
+            { pos: 'MID', name: 'Kovačić' },
+            { pos: 'MID', name: 'Anderson' },
+            { pos: 'FWD', name: 'Ndiaye' },
+            { pos: 'FWD', name: 'Fernández' },
+            { pos: 'FWD', name: 'Semenyo' },
+            { pos: 'FWD', name: 'Haaland' }
+        ],
+        subs: [],
+        notes: "Premier League Matchday 14. City made four changes from the Leeds win — Ruben Dias, Mateo Kovačić, Nico O'Reilly and Antoine Semenyo came in for Khusanov, Bouaddi, Gvardiol and Doku. Erling Haaland converted a penalty in first-half stoppage time (45+2') for his 12th Premier League goal of the season — awarded after O'Reilly was brought down inside the box by Jaidon Anthony. The lead did not last: Igor Thiago, returning from suspension, latched onto a ball that deflected off Dias from Guehi's attempted clearance to equalise in the 88th minute. City had the better xG (2.31 vs 2.11) and more shots (17 vs 14, 7 on target vs 4). Dango Ouattara was clean through late on but put his effort wide. The draw leaves City on 27 pts (W8 D3 L3), remaining 2nd in the Premier League. Sources: 101 Great Goals ('Brentford 1-1 Manchester City: Returning Thiago on target as Maresca's men miss chance to narrow Arsenal lead' — 5 Dec 2026); TNT Sports ('Brentford 0-1 Manchester City LIVE — Haaland scores 12th goal of season after converting penalty' — 5 Dec 2026); World Soccer Talk / WhoScored (confirmed lineups — 5 Dec 2026)."
     },
     'bradford-h-efl-2627': {
         competition: 'Carabao Cup — Quarter-Final',
