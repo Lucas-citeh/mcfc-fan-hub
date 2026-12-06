@@ -180,9 +180,9 @@ const playerProfiles = {
         stats: { 'Appearances': 9, 'PL Goals': 1, 'All Comps Goals': 2, 'Assists': 0 }
     },
     'Erling Haaland': {
-        description: "Norwegian goal machine and Premier League record-breaker. The fastest player ever to reach 100 PL goals (in just 111 matches). First player in history to score against all 25 Premier League teams he has faced. Netted at the Emirates on 29 November to reach 10 PL goals and 15 in all competitions. Scored his 100th home league goal for City against Leeds on 2 December — his first ever goal against them — moving above Eric Brook as City's second-highest home league scorer of all time.",
+        description: "Norwegian goal machine and Premier League record-breaker. The fastest player ever to reach 100 PL goals (in just 111 matches). First player in history to score against all 25 Premier League teams he has faced. Netted at the Emirates on 29 November to reach 10 PL goals and 15 in all competitions. Scored his 100th home league goal for City against Leeds on 2 December — his first ever goal against them — moving above Eric Brook as City's second-highest home league scorer of all time. Converted a penalty on 5 December at Brentford for his 12th PL goal of 2026/27.",
         photo: 'https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Erling_Haaland_June_2025.jpg/330px-Erling_Haaland_June_2025.jpg',
-        stats: { 'PL Goals': 11, 'All Comps Goals': 16, 'Appearances': 14, 'Assists': 0 }
+        stats: { 'PL Goals': 12, 'All Comps Goals': 17, 'Appearances': 15, 'Assists': 0 }
     },
     'Omar Marmoush': {
         description: "DEPARTED (28 Aug 2026): Joined Tottenham Hotspur on a season-long loan with a £60m obligation to buy (£50m guaranteed + £10m add-ons). The Egyptian forward made 61 appearances for City after signing from Eintracht Frankfurt in January 2025, contributing 16 goals and 6 assists across all competitions. He wears No. 22 at Spurs, where he joins former City teammate Savinho. Sources: Sky Sports; Yahoo Sports; Egypt Independent; mancity.com.",
@@ -199,9 +199,9 @@ const playerProfiles = {
         stats: { 'Club': 'Tottenham Hotspur (permanent)', 'Fee': '£85m (£75m + £10m add-ons)', 'Departed': '25 August 2026', 'Previous Contract': 'New 6yr deal signed 29 Jul, sold 27 days later' }
     },
     'Antoine Semenyo': {
-        description: "Ghanaian flyer who joined from Bournemouth in January 2026 and hit the ground running. Scored the winner in the FA Cup Final. Doubled up against Sunderland on 20 September 2026 to open his 2026/27 account. INJURY: Suffered a knee injury (collateral damage around the knee, no major ligament rupture) in the 3-2 win over Ipswich Town on 17 October 2026. Manager Enzo Maresca confirmed on 19 October that Semenyo faces up to eight weeks out — expected return December 2026. Sources: PA Media/DPA (Qatar Tribune — 19 Oct 2026); Reuters via ARY News; Sports Mole.",
+        description: "Ghanaian flyer who joined from Bournemouth in January 2026 and hit the ground running. Scored the winner in the FA Cup Final. Doubled up against Sunderland on 20 September 2026 to open his 2026/27 account. INJURY: Suffered a knee injury (collateral damage around the knee, no major ligament rupture) in the 3-2 win over Ipswich Town on 17 October 2026. RETURNED: Started and completed 90 minutes at Brentford on 5 December, confirming full fitness after his seven-week absence. Sources: PA Media/DPA (Qatar Tribune — 19 Oct 2026); Reuters via ARY News; Sports Mole; mancity.com (confirmed XI — 5 Dec 2026).",
         photo: 'https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Antoine_Semenyo_2026.png/330px-Antoine_Semenyo_2026.png',
-        stats: { 'PL Goals': 2, 'All Comps Goals': 2, 'Appearances': 6, 'Status': 'Injured — est. return December 2026' }
+        stats: { 'PL Goals': 2, 'All Comps Goals': 2, 'Appearances': 7, 'Status': 'Available' }
     },
     'Pep Guardiola': {
         description: "Manager of Manchester City 2016–2026. Tactical innovator, six-time Premier League winner, Champions League winner (2023), and one of the most decorated managers in football history. Departed after 593 games following the 2025/26 season.",
@@ -245,7 +245,7 @@ const playerProfiles = {
     },
     'Enzo Fernández': {
         description: "Argentine World Cup winner signed from Chelsea in a joint British-record £125m deal on 1 September 2026, equalling Liverpool's fee for Alexander Isak. Wears No. 17 — the shirt made famous by Kevin De Bruyne during his decade at the Etihad. A dynamic central midfielder who excels at progressing the ball, pressing, and arriving late into the box. Scored his first City PL goal against Sunderland (20 Sep), his first UCL goal at RB Leipzig (4 Nov), his second PL goal at Arsenal (29 Nov), and his third PL goal vs Leeds on 2 December — finishing from Doku's cross to open City's first win in six league games. Five-year contract to June 2031. Sources: mancity.com; ESPN; Sky Sports.",
-        stats: { 'Appearances': 7, 'PL Goals': 3, 'All Comps Goals': 4, 'Assists': 0 }
+        stats: { 'Appearances': 8, 'PL Goals': 3, 'All Comps Goals': 4, 'Assists': 0 }
     },
     'Iliman Ndiaye': {
         description: "Senegal international winger signed from Everton for £65m on 1 September 2026. Wears No. 7. The 26-year-old is equally effective on either flank and was one of the Premier League's standout performers across two seasons at Goodison Park. City moved quickly after Tottenham's pursuit collapsed. \"My heart was set on joining City,\" Ndiaye told mancity.com. Five-year contract. Sources: mancity.com ('Ndiaye signs for City'; 'Ndiaye: My heart was set on joining City' — 1 Sep 2026); ESPN; Sky Sports; Washington Times.",
