@@ -180,9 +180,9 @@ const playerProfiles = {
         stats: { 'Appearances': 9, 'PL Goals': 1, 'All Comps Goals': 2, 'Assists': 0 }
     },
     'Erling Haaland': {
-        description: "Norwegian goal machine and Premier League record-breaker. The fastest player ever to reach 100 PL goals (in just 111 matches). First player in history to score against all 25 Premier League teams he has faced. Netted at the Emirates on 29 November to reach 10 PL goals and 15 in all competitions. Scored his 100th home league goal for City against Leeds on 2 December — his first ever goal against them — moving above Eric Brook as City's second-highest home league scorer of all time. Converted a penalty on 5 December at Brentford for his 12th PL goal of 2026/27.",
+        description: "Norwegian goal machine and Premier League record-breaker. The fastest player ever to reach 100 PL goals (in just 111 matches). First player in history to score against all 25 Premier League teams he has faced. Netted at the Emirates on 29 November to reach 10 PL goals and 15 in all competitions. Scored his 100th home league goal for City against Leeds on 2 December — his first ever goal against them — moving above Eric Brook as City's second-highest home league scorer of all time. Converted a penalty on 5 December at Brentford for his 12th PL goal of 2026/27. Equalised in the 73rd minute at Camp Nou on 8 December but Raphinha's 78th-minute winner denied City a point.",
         photo: 'https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Erling_Haaland_June_2025.jpg/330px-Erling_Haaland_June_2025.jpg',
-        stats: { 'PL Goals': 12, 'All Comps Goals': 17, 'Appearances': 15, 'Assists': 0 }
+        stats: { 'PL Goals': 12, 'All Comps Goals': 18, 'Appearances': 16, 'Assists': 0 }
     },
     'Omar Marmoush': {
         description: "DEPARTED (28 Aug 2026): Joined Tottenham Hotspur on a season-long loan with a £60m obligation to buy (£50m guaranteed + £10m add-ons). The Egyptian forward made 61 appearances for City after signing from Eintracht Frankfurt in January 2025, contributing 16 goals and 6 assists across all competitions. He wears No. 22 at Spurs, where he joins former City teammate Savinho. Sources: Sky Sports; Yahoo Sports; Egypt Independent; mancity.com.",
@@ -1021,6 +1021,24 @@ const matchProfiles = {
         ],
         subs: [],
         notes: "Premier League Matchday 14. City made four changes from the Leeds win — Ruben Dias, Mateo Kovačić, Nico O'Reilly and Antoine Semenyo came in for Khusanov, Bouaddi, Gvardiol and Doku. Erling Haaland converted a penalty in first-half stoppage time (45+2') for his 12th Premier League goal of the season — awarded after O'Reilly was brought down inside the box by Jaidon Anthony. The lead did not last: Igor Thiago, returning from suspension, latched onto a ball that deflected off Dias from Guehi's attempted clearance to equalise in the 88th minute. City had the better xG (2.31 vs 2.11) and more shots (17 vs 14, 7 on target vs 4). Dango Ouattara was clean through late on but put his effort wide. The draw leaves City on 27 pts (W8 D3 L3), remaining 2nd in the Premier League. Sources: 101 Great Goals ('Brentford 1-1 Manchester City: Returning Thiago on target as Maresca's men miss chance to narrow Arsenal lead' — 5 Dec 2026); TNT Sports ('Brentford 0-1 Manchester City LIVE — Haaland scores 12th goal of season after converting penalty' — 5 Dec 2026); World Soccer Talk / WhoScored (confirmed lineups — 5 Dec 2026)."
+    },
+    'barcelona-a-ucl-2627': {
+        competition: 'UEFA Champions League — MD6',
+        title: 'Barcelona 2-1 Manchester City',
+        meta: 'Camp Nou, Barcelona · Tue 8 Dec 2026 · FT',
+        lineupConfirmed: false,
+        result: {
+            home: 2, away: 1,
+            scorers: "Fermín López 34' (BAR); Haaland 73' (MCI); Raphinha 78' (BAR)"
+        },
+        lineup: [],
+        notes: "UCL League Phase Matchday 6. Barcelona took the lead through Fermín López in the 34th minute. Erling Haaland equalised in the 73rd, but Raphinha restored Barcelona's advantage just five minutes later (78') to settle the tie. Abdukodir Khusanov went close to forcing a draw in stoppage time, hitting the post with a header. Barcelona move to the top of the UCL league phase standings with the win. City's UCL record: P6 W3 D1 L2 (10 points). City have one win from their last seven games across all competitions. Sources: ESPN ('Barcelona 2-1 Man City, 8 Dec 2026 Final Score'); NBC Sports ('Barcelona 2-1 Manchester City: Final score, goals, highlights, reaction'); Sports Mole ('Ruthless Raphinha scores again to hand Barcelona victory over Man City' — 8 Dec 2026); CBS Sports (Champions League Matchday 6); VAVEL USA."
+    },
+    'chelsea-h-2627': {
+        competition: 'Premier League',
+        title: 'Manchester City vs Chelsea',
+        meta: 'Etihad Stadium · Sat 12 Dec 2026 · 12:30 GMT',
+        lineup: []
     },
     'bradford-h-efl-2627': {
         competition: 'Carabao Cup — Quarter-Final',
