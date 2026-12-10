@@ -182,7 +182,7 @@ const playerProfiles = {
     'Erling Haaland': {
         description: "Norwegian goal machine and Premier League record-breaker. The fastest player ever to reach 100 PL goals (in just 111 matches). First player in history to score against all 25 Premier League teams he has faced. Netted at the Emirates on 29 November to reach 10 PL goals and 15 in all competitions. Scored his 100th home league goal for City against Leeds on 2 December — his first ever goal against them — moving above Eric Brook as City's second-highest home league scorer of all time. Converted a penalty on 5 December at Brentford for his 12th PL goal of 2026/27. Equalised in the 73rd minute at Camp Nou on 8 December but Raphinha's 78th-minute winner denied City a point.",
         photo: 'https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Erling_Haaland_June_2025.jpg/330px-Erling_Haaland_June_2025.jpg',
-        stats: { 'PL Goals': 12, 'All Comps Goals': 18, 'Appearances': 16, 'Assists': 0 }
+        stats: { 'PL Goals': 12, 'All Comps Goals': 19, 'Appearances': 17, 'Assists': 0 }
     },
     'Omar Marmoush': {
         description: "DEPARTED (28 Aug 2026): Joined Tottenham Hotspur on a season-long loan with a £60m obligation to buy (£50m guaranteed + £10m add-ons). The Egyptian forward made 61 appearances for City after signing from Eintracht Frankfurt in January 2025, contributing 16 goals and 6 assists across all competitions. He wears No. 22 at Spurs, where he joins former City teammate Savinho. Sources: Sky Sports; Yahoo Sports; Egypt Independent; mancity.com.",
