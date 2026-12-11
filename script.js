@@ -1037,7 +1037,7 @@ const matchProfiles = {
     'chelsea-h-2627': {
         competition: 'Premier League',
         title: 'Manchester City vs Chelsea',
-        meta: 'Etihad Stadium · Sat 12 Dec 2026 · 12:30 GMT',
+        meta: 'Etihad Stadium · Sat 12 Dec 2026 · 17:30 GMT',
         lineup: []
     },
     'bradford-h-efl-2627': {
