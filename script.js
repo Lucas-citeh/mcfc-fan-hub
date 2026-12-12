@@ -180,9 +180,9 @@ const playerProfiles = {
         stats: { 'Appearances': 9, 'PL Goals': 1, 'All Comps Goals': 2, 'Assists': 0 }
     },
     'Erling Haaland': {
-        description: "Norwegian goal machine and Premier League record-breaker. The fastest player ever to reach 100 PL goals (in just 111 matches). First player in history to score against all 25 Premier League teams he has faced. Netted at the Emirates on 29 November to reach 10 PL goals and 15 in all competitions. Scored his 100th home league goal for City against Leeds on 2 December — his first ever goal against them — moving above Eric Brook as City's second-highest home league scorer of all time. Converted a penalty on 5 December at Brentford for his 12th PL goal of 2026/27. Equalised in the 73rd minute at Camp Nou on 8 December but Raphinha's 78th-minute winner denied City a point.",
+        description: "Norwegian goal machine and Premier League record-breaker. The fastest player ever to reach 100 PL goals (in just 111 matches). First player in history to score against all 25 Premier League teams he has faced. Netted at the Emirates on 29 November to reach 10 PL goals and 15 in all competitions. Scored his 100th home league goal for City against Leeds on 2 December — his first ever goal against them — moving above Eric Brook as City's second-highest home league scorer of all time. Converted a penalty on 5 December at Brentford for his 12th PL goal of 2026/27. Equalised in the 73rd minute at Camp Nou on 8 December but Raphinha's 78th-minute winner denied City a point. Equalised again on 12 December against Chelsea to make it 1-1 — his 13th PL goal of the season — in a 3-3 draw at the Etihad.",
         photo: 'https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Erling_Haaland_June_2025.jpg/330px-Erling_Haaland_June_2025.jpg',
-        stats: { 'PL Goals': 12, 'All Comps Goals': 19, 'Appearances': 17, 'Assists': 0 }
+        stats: { 'PL Goals': 13, 'All Comps Goals': 19, 'Appearances': 18, 'Assists': 0 }
     },
     'Omar Marmoush': {
         description: "DEPARTED (28 Aug 2026): Joined Tottenham Hotspur on a season-long loan with a £60m obligation to buy (£50m guaranteed + £10m add-ons). The Egyptian forward made 61 appearances for City after signing from Eintracht Frankfurt in January 2025, contributing 16 goals and 6 assists across all competitions. He wears No. 22 at Spurs, where he joins former City teammate Savinho. Sources: Sky Sports; Yahoo Sports; Egypt Independent; mancity.com.",
@@ -248,8 +248,8 @@ const playerProfiles = {
         stats: { 'Appearances': 8, 'PL Goals': 3, 'All Comps Goals': 4, 'Assists': 0 }
     },
     'Iliman Ndiaye': {
-        description: "Senegal international winger signed from Everton for £65m on 1 September 2026. Wears No. 7. The 26-year-old is equally effective on either flank and was one of the Premier League's standout performers across two seasons at Goodison Park. City moved quickly after Tottenham's pursuit collapsed. \"My heart was set on joining City,\" Ndiaye told mancity.com. Five-year contract. Sources: mancity.com ('Ndiaye signs for City'; 'Ndiaye: My heart was set on joining City' — 1 Sep 2026); ESPN; Sky Sports; Washington Times.",
-        stats: { 'Appearances': 0, 'PL Goals': 0, 'All Comps Goals': 0, 'Assists': 0 }
+        description: "Senegal international winger signed from Everton for £65m on 1 September 2026. Wears No. 7. The 26-year-old is equally effective on either flank and was one of the Premier League's standout performers across two seasons at Goodison Park. City moved quickly after Tottenham's pursuit collapsed. \"My heart was set on joining City,\" Ndiaye told mancity.com. Came off the bench against Chelsea on 12 December and scored his first Premier League goal for City in the 62nd minute to put City 2-1 up in a 3-3 draw at the Etihad. Five-year contract. Sources: mancity.com ('Ndiaye signs for City'; 'Ndiaye: My heart was set on joining City' — 1 Sep 2026); ESPN; Sky Sports; Washington Times.",
+        stats: { 'Appearances': 9, 'PL Goals': 1, 'All Comps Goals': 1, 'Assists': 0 }
     }
 };
 
@@ -1036,9 +1036,31 @@ const matchProfiles = {
     },
     'chelsea-h-2627': {
         competition: 'Premier League',
-        title: 'Manchester City vs Chelsea',
-        meta: 'Etihad Stadium · Sat 12 Dec 2026 · 17:30 GMT',
-        lineup: []
+        title: 'Manchester City 3-3 Chelsea',
+        meta: 'Etihad Stadium · Sat 12 Dec 2026 · FT',
+        lineupConfirmed: true,
+        result: {
+            home: 3, away: 3,
+            scorers: "Haaland 52', Ndiaye 62' (sub), Colwill 84' OG (MCI); Colwill 20', Rogers 74', Palmer 78' (CHE — after VAR review)"
+        },
+        lineup: [
+            { pos: 'GK',  name: 'Donnarumma' },
+            { pos: 'DEF', name: 'Khusanov' },
+            { pos: 'DEF', name: 'Dias (C)' },
+            { pos: 'DEF', name: 'Guehi' },
+            { pos: 'DEF', name: 'Gvardiol' },
+            { pos: 'MID', name: 'Bouaddi' },
+            { pos: 'MID', name: 'Anderson' },
+            { pos: 'FWD', name: 'Semenyo' },
+            { pos: 'FWD', name: 'Fernández' },
+            { pos: 'FWD', name: 'Doku' },
+            { pos: 'FWD', name: 'Haaland' }
+        ],
+        subs: [
+            { name: 'Ndiaye', on: 'Semenyo' },
+            { name: 'Cherki' }
+        ],
+        notes: "Premier League Matchday 15. Maresca's first return fixture against Chelsea, his former club. Levi Colwill opened the scoring in the 20th minute, converting Pedro Neto's delivery at the back post. Haaland equalised in the 52nd minute — his 13th PL goal of 2026/27. Iliman Ndiaye, introduced from the bench, put City ahead with a finish in the 62nd minute — his first PL goal of the season. Morgan Rogers levelled for Chelsea in the 74th minute with a header on his 100th Premier League appearance. Cole Palmer restored the visitors' lead after a lengthy VAR review in the 78th minute. Colwill then turned a City cross into his own net in the 84th minute to make it 3-3 — a moment that rocked both sides. City pushed for a winner without finding one. Chelsea lineup: Martinez; Palestra, Acheampong, Colwill, Chavarría; Caicedo, Lavia; Rogers, Palmer, Neto; Emegha. Attendance: 60,356. City in PL 2026/27: W8 D4 L3, 28 pts, GD +10. Sources: Sky Sports ('Man City 3-3 Chelsea: VAR takes centre stage in chaotic game at Etihad as Enzo Maresca denied victory against former side' — 12 Dec 2026); VAVEL USA (12 Dec 2026); Sports Mole (12 Dec 2026); TNT Sports live commentary (12 Dec 2026)."
     },
     'bradford-h-efl-2627': {
         competition: 'Carabao Cup — Quarter-Final',
