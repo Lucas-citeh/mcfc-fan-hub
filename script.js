@@ -1091,6 +1091,36 @@ const matchProfiles = {
             { pos: 'FWD', name: 'Haaland' }
         ],
         notes: "Premier League Matchday 12. City led twice — Haaland (34') from Gvardiol's cutback and Fernández (48') from Bouaddi's incisive pass — but Arsenal levelled both times. Kai Havertz headed in Mikel Merino's delivery at 40'. Jurriën Timber converted from an 83rd-minute corner to make it 2-2. City were denied a stoppage-time penalty appeal; Maresca said post-match 'we were denied a clear penalty.' Timber escaped a red card despite being accused of pulling Doku's hair. An Arsenal goal from Havertz was ruled out for offside in the first half. Arsenal top (29 pts); City 2nd (23 pts), 6 points behind. City winless in five Premier League games. Sources: ESPN ('Arsenal 2-2 Man City: Champions snatch point despite late VAR controversy' — 29 Nov 2026); Arseblog; 101greatgoals.com; FotMob (confirmed lineups — 29 Nov 2026)."
+    },
+    'hull-h-2627': {
+        competition: 'Premier League',
+        title: 'Manchester City vs Hull City',
+        meta: 'Etihad Stadium · Sat 19 Dec 2026 · 15:00 GMT',
+        lineup: []
+    },
+    'newcastle-a-2627': {
+        competition: 'Premier League',
+        title: 'Newcastle United vs Manchester City',
+        meta: 'St James\' Park · Sat 26 Dec 2026 · 12:30 GMT',
+        lineup: []
+    },
+    'everton-a-2627': {
+        competition: 'Premier League',
+        title: 'Everton vs Manchester City',
+        meta: 'Goodison Park · Tue 29 Dec 2026 · 20:00 GMT',
+        lineup: []
+    },
+    'lens-a-ucl-2627': {
+        competition: 'UEFA Champions League — MD7',
+        title: 'RC Lens vs Manchester City',
+        meta: 'Stade Bollaert-Delelis, Lens · Wed 20 Jan 2027 · 20:00 GMT',
+        lineup: []
+    },
+    'sporting-h-ucl-2627': {
+        competition: 'UEFA Champions League — MD8',
+        title: 'Manchester City vs Sporting CP',
+        meta: 'Etihad Stadium · Wed 27 Jan 2027 · 20:00 GMT',
+        lineup: []
     }
 };
 
