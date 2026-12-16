@@ -1064,9 +1064,30 @@ const matchProfiles = {
     },
     'bradford-h-efl-2627': {
         competition: 'Carabao Cup — Quarter-Final',
-        title: 'Manchester City vs Bradford City',
-        meta: 'Etihad Stadium · Tue 15 Dec 2026 · 20:00 GMT',
-        lineup: []
+        title: 'Manchester City 5-0 Bradford City',
+        meta: 'Etihad Stadium · Tue 15 Dec 2026 · FT',
+        lineupConfirmed: true,
+        result: {
+            home: 5, away: 0,
+            scorers: "O'Reilly 3', Lewis 33', Ait-Nouri 47', Cherki 51', Gillesphey OG 53'"
+        },
+        lineup: [
+            { pos: 'GK',  name: 'Rulli' },
+            { pos: 'DEF', name: 'Nunes' },
+            { pos: 'DEF', name: 'Dias' },
+            { pos: 'DEF', name: 'Vitor Reis' },
+            { pos: 'DEF', name: "O'Reilly" },
+            { pos: 'MID', name: 'Bouaddi' },
+            { pos: 'MID', name: 'Lewis' },
+            { pos: 'MID', name: 'Cherki' },
+            { pos: 'FWD', name: 'Foden' },
+            { pos: 'FWD', name: 'Elias' },
+            { pos: 'FWD', name: 'Semenyo' }
+        ],
+        subs: [
+            { minute: 46, name: 'Ait-Nouri' }
+        ],
+        notes: "City eased into a fourth consecutive Carabao Cup semi-final with a commanding 5-0 victory over League One Bradford City. Matthew Pennington was shown a straight red card in the 6th minute for denying an obvious goalscoring opportunity — tripping Semenyo as he raced clear. Nico O'Reilly scored City's opener after just 3 minutes; Rico Lewis doubled the lead in the 33rd minute with a surging run from midfield. Rayan Ait-Nouri, introduced at half-time, made it 3-0 in the 47th. Rayan Cherki scored City's fourth in the 51st minute — adding to his three assists on the night. Macaulay Gillesphey's own goal completed the rout in the 53rd minute. Gerónimo Rulli captained City in goal. City are through to the semi-finals where the draw is yet to be confirmed. Sources: mancity.com ('City reach Carabao Cup semi-finals after five-star Bradford victory' — 15 Dec 2026); Sky Sports (live blog — 15 Dec 2026); VAVEL USA; World Soccer Talk (confirmed lineups); City Xtra on X (red card — 6')."
     },
     'arsenal-a-2627': {
         competition: 'Premier League',
