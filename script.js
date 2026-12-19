@@ -1115,9 +1115,33 @@ const matchProfiles = {
     },
     'hull-h-2627': {
         competition: 'Premier League',
-        title: 'Manchester City vs Hull City',
-        meta: 'Etihad Stadium · Sat 19 Dec 2026 · 15:00 GMT',
-        lineup: []
+        title: 'Manchester City 2-1 Hull City',
+        meta: 'Etihad Stadium · Sat 19 Dec 2026 · FT',
+        lineupConfirmed: true,
+        result: {
+            home: 2, away: 1,
+            scorers: "Haaland 42', 76' (MCI); Ansah 86' (HUL — after Donnarumma error)"
+        },
+        lineup: [
+            { pos: 'GK',  name: 'Donnarumma' },
+            { pos: 'DEF', name: 'Khusanov' },
+            { pos: 'DEF', name: 'Dias' },
+            { pos: 'DEF', name: 'Guehi' },
+            { pos: 'DEF', name: 'Gvardiol' },
+            { pos: 'MID', name: 'Anderson' },
+            { pos: 'MID', name: 'Fernández' },
+            { pos: 'FWD', name: 'Ndiaye' },
+            { pos: 'FWD', name: 'Cherki' },
+            { pos: 'FWD', name: 'Doku' },
+            { pos: 'FWD', name: 'Haaland' }
+        ],
+        subs: [
+            { minute: 78, name: 'Semenyo', on: 'Ndiaye' },
+            { minute: 78, name: "O'Reilly", on: 'Fernández' },
+            { minute: 83, name: 'Foden', on: 'Cherki' },
+            { name: 'Bouaddi', on: 'Anderson' }
+        ],
+        notes: "Premier League Matchday 16. Erling Haaland scored in each half — a 42nd-minute header from Gvardiol's cross and a 76th-minute finish (assist reported as Fernández) — to take his Premier League tally to 15 for 2026/27. Hull substitute Ilyas Ansah pulled one back in the 86th minute after Gianluigi Donnarumma passed the ball straight to him, making for a nervy finish. Maresca, asked about Donnarumma's errors, called him 'one of the best keepers in the world' and said he needed support. The win lifts City to 31 points (W9 D4 L3, GD +11), second and three points behind leaders Arsenal, and ended Hull's five-match unbeaten run. Hull XI: Tzolakis; Coyle, Ajayi, Egan, Mendy; Norton-Cuffy, Gourna-Douath, Slater; Crooks, Belloumi, Thomas (Ansah on the bench; top scorer McBurnie absent). Substitution minutes are from a single timeline and the Bouaddi change has no confirmed minute. City bench: Rulli, Reis, Nunes, Bouaddi, O'Reilly, Allan, Semenyo, Foden, Lewis. Sources: Sky Sports ('Man City 2-1 Hull: Erling Haaland scores twice but Gianluigi Donnarumma's error leads to nervy ending at Etihad' — 19 Dec 2026); mancity.com ('Haaland brace sees off stubborn Hull' — 19 Dec 2026); ESPN; TNT Sports; NBC Sports; Yahoo Sports (confirmed line-ups)."
     },
     'newcastle-a-2627': {
         competition: 'Premier League',
